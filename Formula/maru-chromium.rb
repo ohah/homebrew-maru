@@ -22,12 +22,12 @@
 class MaruChromium < Formula
   desc "Chromium engine (CEF offscreen rendering) for maru terminal browser tabs"
   homepage "https://github.com/ohah/maru"
-  url "https://github.com/ohah/maru/archive/1e4e438525e68eb8e8daf6373783c1fdb17f23cc.tar.gz"
+  url "https://github.com/ohah/maru/archive/24b40cdab94f6708a30faf6b0a254dfd1b439886.tar.gz"
   version "0.1.1"
-  sha256 "7250edcf4ca6c968ba9216ea2d2f8635bff0a337aca9e7d55c2c2c76a4e11b59"
+  sha256 "b6472c426db28291bc8a504d31b4a02cf28a8e2bda875ad86e7c2da49bf1d974"
   # maru(MIT)·CEF(BSD-3-Clause)·Chromium 안 FFmpeg 등(LGPL) — 구성요소별 전문은 libexec/licenses(docs/third-party-licenses.md).
   license all_of: ["MIT", "BSD-3-Clause", "LGPL-2.1-or-later"]
-  revision 1
+  revision 2
 
   # zig 는 minor 마다 빌드 API 가 깨진다 — maru 가 쓰는 판에 고정한다. 지금은
   # `zig` 의 별칭이다 — `brew audit` 의 별칭 검사는 homebrew/core 에만 걸려 이 tap 에서는 조용하다(`--strict` 실측).
